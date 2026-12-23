@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Bogdan Tkachuk",
+    "email": "bogdan@example.com",
+    "title": "Software Engineering Student & Plugin Developer",
+    "bio": "Building backend APIs with Node.js and Express and plugins for Atlassian Jira."
+  },
+  {
+    "id": 2,
+    "name": "Daniyal Updated",
+    "email": "daniyal.updated@example.com",
+    "title": "Senior Backend Developer",
+    "bio": "Updated bio for portfolio API."
+  }
+]
